@@ -1,0 +1,17 @@
+A single realistic extreme close-up of the woman from <Picture 1> performing intense, exaggerated facial expressions, 5 seconds, vertical 9:16, fixed eye-level camera, no cuts, no zoom, no camera movement. Silent, no speech, no music.
+
+<Picture 1> is the appearance reference: keep exactly this woman's face, wet-look jet-black slicked-back hair, cobalt-blue winged eyeshadow with small rhinestones, dark eyebrows, freckles, glossy deep-plum lips, chrome ear cuffs, iridescent silver high collar, pale peach studio backdrop and crisp beauty lighting.
+
+<Video 1> is the performance reference: follow its head turns and tilts, timing, eyes, eyebrows, nose, jaw, lips, teeth and tongue exactly, at the same extreme intensity. Do not copy its gray untextured surface, bald head or bare shoulders.
+
+Performance, in order:
+0.0-0.3s: neutral face looking into the lens.
+0.5-1.1s: an angry growl: head lowered, eyebrows pulled down, nose wrinkled, lips pulled back with clenched teeth bared.
+1.3-2.0s: a full scream: jaw dropped as far as it goes, mouth wide open showing teeth and the inside of the mouth, eyebrows low, eyes wide, head thrown back slightly.
+2.2-3.0s: the scream turns into a wild face: eyebrows shoot up, eyes very wide, mouth wide open with the tongue sticking far out and down over the lower lip, head tilted.
+3.2-3.5s: tongue still out, the jaw and tongue swing toward the right side of the frame, head turns with it, and the eye on the right side of the frame winks shut.
+3.6-3.9s: tongue still out, the jaw and tongue swing to the left side of the frame, both eyes open again.
+4.1-4.4s: the tongue goes back in, the mouth closes into a tight puckered pout, eyes glance sideways.
+4.7-5.0s: a crooked one-sided smirk, mouth corner on the right side of the frame pulled up, opposite eyebrow raised, eyes back on the lens.
+
+Same woman and same framing from the first frame to the last. Expressions are big, clear and muscular, with real skin folds around the nose, mouth and eyes. Natural skin texture, wet pink tongue, makeup stays intact.

@@ -1,0 +1,14 @@
+Use your built-in image generation tool to create ONE image and save it as char_b.png in the current directory. Do not write any code to draw it; generate it with the image tool, then copy the result file here as char_b.png. Reply with the final file path only.
+
+Image spec:
+- Portrait orientation, 9:16 aspect ratio (1024x1536 or the closest tall size available).
+- Photorealistic high-fashion editorial beauty close-up of an original fictional adult woman in her mid twenties, not resembling any real person or celebrity.
+- Tight framing: the face fills most of the frame, straight on, eye-level camera, head upright and centered. Top of the head just inside the upper edge, chin at about three quarters of the frame height, neck and a high collar reaching the bottom edge. Both ears visible.
+- Hair: jet-black, wet-look, slicked straight back and tight to the skull, nothing covering the forehead, eyebrows or eyes.
+- Makeup: bold graphic cobalt-blue winged eyeshadow with tiny silver rhinestones at the outer corners, strong dark eyebrows, glossy deep-plum lips, dewy skin, a band of freckles across nose and cheeks, soft coral blush.
+- Styling: chunky chrome ear cuffs on both ears, a high padded collar in iridescent silver fabric.
+- Expression: fully neutral and relaxed, both eyes open and looking directly into the lens, lips closed, no smile.
+- Lighting: crisp frontal beauty-dish studio light, bright even face, soft shadow under the chin.
+- Background: plain seamless pale peach studio backdrop, slightly out of focus.
+- Real skin texture with visible pores and fine hairs, no plastic retouching.
+- No text, no watermark, no border, no hands, no props.

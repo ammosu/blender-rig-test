@@ -1,0 +1,17 @@
+# third-party rig (GPL, get it from the author) and scene files that embed it
+dl/
+*.blend
+*.blend1
+
+__pycache__/
+codex_char.log
+
+# renders: keep only the final demos, the reference clips and the generated clips
+out/*
+!out/demo_big_side_by_side.mp4
+!out/demo_big_stacked.mp4
+!out/demo_perf_side_by_side.mp4
+!out/demo_extreme_side_by_side.mp4
+!out/demo_extreme_stacked.mp4
+!out/demo_steps_side_by_side.mp4
+!out/demo_steps_stacked.mp4

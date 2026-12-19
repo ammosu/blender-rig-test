@@ -1,0 +1,16 @@
+A single realistic close-up of the woman from <Picture 1> making big, playful, exaggerated facial expressions, 5 seconds, vertical 9:16, fixed eye-level camera, no cuts, no zoom, no camera movement. Silent, no speech, no music.
+
+<Picture 1> is the appearance reference: keep exactly this woman's face, shoulder-length dark brown hair tucked behind her ears, natural makeup, small stud earrings, off-white knit top, warm-gray studio backdrop and soft even lighting.
+
+<Video 1> is the performance reference: follow its framing, head turns and tilts, timing, eyes, eyebrows, jaw, mouth and tongue exactly, at the same large intensity. Do not copy its gray untextured surface, bald head or bare shoulders.
+
+Performance, in order:
+0.0-0.6s: neutral face looking into the lens, one quick blink.
+0.6-1.7s: sudden big surprise: eyebrows shoot up, eyes open very wide, jaw drops and the mouth opens into a large round "O", head pulls back slightly.
+1.7-2.5s: the surprise melts into a wide open grin showing her teeth, cheeks lifted, as she turns her head clearly toward the left side of the frame.
+2.5-3.2s: she swings her head back the other way with a tilt and gives a big cheeky wink with the eye on the right side of the frame, still grinning.
+3.3-4.0s: playful face: she opens her mouth and sticks her tongue out, eyes half-squinted, head tilted.
+4.1-4.5s: she closes her mouth and puckers her lips in a quick kiss, nodding slightly.
+4.6-5.0s: she breaks into a big open-mouth laugh with raised eyebrows, head tilted back a little.
+
+Same woman and same framing from the first frame to the last. Expressions are big and clear, natural skin texture, hair moves naturally with the head.

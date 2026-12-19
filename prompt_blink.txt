@@ -1,0 +1,12 @@
+Create one realistic beauty close-up, 3 seconds, 9:16, 1080p if available. Fixed eye-level camera. No cuts, zooms, transitions, dialogue, subtitles or music.
+
+Video 1 is the performance reference: follow its timing, framing, head position and eyelid movement exactly.
+Image 1 is the appearance reference: keep this woman's face, hair, makeup, earrings, knit top, backdrop and lighting.
+
+Performance:
+00:00-01:20 - She looks straight into the lens, neutral and still, lips closed.
+01:20-01:60 - One natural blink: both eyelids close together, stay shut for a brief instant, then open.
+01:60-03:00 - She holds the same neutral gaze into the lens, still.
+
+Check: same face and framing from the first frame to the last. Exactly one blink, both eyes together. No smile, no speech, no head turn, no extra expressions, no skin smoothing, no drifting light.
+Do not carry over the gray surface, blank eyes, bald head or bare shoulders of Video 1; they are only a motion guide.

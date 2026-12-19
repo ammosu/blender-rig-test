@@ -1,0 +1,9 @@
+A single realistic beauty close-up of the woman from <Picture 1>, 5 seconds, vertical 9:16, fixed eye-level camera, no cuts, no zoom, no camera movement. Silent, no speech, no music.
+
+<Picture 1> is the appearance reference: keep exactly this woman's face, shoulder-length dark brown hair tucked behind her ears, natural makeup, small stud earrings, off-white knit top, warm-gray studio backdrop and soft even lighting.
+
+<Video 1> is the performance reference: follow only its framing, head position, timing and eyelid movement. Do not copy its gray untextured surface, bald head, empty eye sockets or bare shoulders.
+
+Performance: she looks straight into the lens with a neutral, relaxed face and closed lips, holding still. At about 1.3 seconds she blinks once, naturally: both eyelids close together, stay shut for an instant, then open again by about 1.7 seconds. After that she keeps the same calm gaze into the lens until the end, without blinking again.
+
+Same face and same framing from the first frame to the last. Exactly one blink, both eyes together. No smile, no head turn, no talking, no extra expressions, natural skin texture.

@@ -1,0 +1,13 @@
+Use your built-in image generation tool to create ONE image and save it as char_a.png in the current directory. Do not write any code to draw it; generate it with the image tool, then copy the result file here as char_a.png. Reply with the final file path only.
+
+Image spec:
+- Portrait orientation, 9:16 aspect ratio (1024x1536 or the closest tall size available).
+- Photorealistic beauty close-up of an original fictional adult woman in her late twenties, East Asian, not resembling any real person or celebrity.
+- Shoulder-length dark brown hair tucked behind both ears so the whole face, both eyebrows and both ears are clearly visible. No fringe covering the eyes or brows.
+- Soft natural makeup, small silver stud earrings, plain off-white knit top with bare neck visible.
+- Framing: head and both shoulders, facing the camera straight on, eye-level camera, head upright and centered, top of the hair near the upper edge with a little headroom, shoulders reaching the bottom edge.
+- Expression: fully neutral and relaxed, both eyes open and looking directly into the lens, lips closed, no smile.
+- Lighting: soft, even, frontal studio light, no hard shadows on the face.
+- Background: plain seamless warm-gray studio backdrop, slightly out of focus.
+- Natural skin texture with visible pores, no heavy retouching.
+- No text, no watermark, no border, no hands, no props.

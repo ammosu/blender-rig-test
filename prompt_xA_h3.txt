@@ -1,0 +1,15 @@
+A single realistic extreme close-up of the woman from <Picture 1> performing intense, exaggerated facial expressions, 5 seconds, vertical 9:16, fixed eye-level camera, no cuts, no zoom, no camera movement. Silent, no speech, no music.
+
+<Picture 1> is the appearance reference: keep exactly this woman's face, wet-look jet-black slicked-back hair, cobalt-blue winged eyeshadow with small rhinestones, dark eyebrows, freckles, glossy deep-plum lips, chrome ear cuffs, iridescent silver high collar, pale peach studio backdrop and crisp beauty lighting.
+
+<Video 1> is the performance reference: follow its head turns and tilts, timing, eyes, eyebrows, nose, jaw, lips and teeth exactly, at the same extreme intensity. Do not copy its gray untextured surface, bald head or bare shoulders.
+
+Performance, in order:
+0.0-0.5s: neutral face looking into the lens, one quick blink.
+0.7-1.4s: a crooked one-sided smirk: the mouth corner on the right side of the frame pulls far up and sideways, that eye narrows, the opposite eyebrow lifts, head tilts and turns slightly.
+1.7-2.3s: the smirk flips to the other side: the corner on the left side of the frame pulls up, the upper lip lifts there to show some teeth, the other eyebrow lifts, head tilts the other way.
+2.6-3.3s: a huge open-mouth laugh, teeth showing, cheeks pushed up, eyes squeezed nearly shut, head thrown back a little.
+3.6-4.1s: the laugh drops into disgust: nose wrinkled hard, upper lip curled up, eyebrows pulled down, teeth bared, head dipping forward.
+4.4-5.0s: a full snarl: mouth stretched wide and open, upper and lower teeth bared, jaw pushed to one side, nose wrinkled, eyebrows low, angry stare into the lens.
+
+Same woman and same framing from the first frame to the last. Expressions are big, clear and muscular, with real skin folds around the nose, mouth and eyes. Natural skin texture, makeup stays intact.

@@ -1,0 +1,17 @@
+A single realistic extreme close-up of the woman from <Picture 1>, 5 seconds, vertical 9:16, fixed eye-level camera, no cuts, no zoom, no camera movement. Silent, no speech, no music. Her face is posed slowly and deliberately, one feature at a time, like a puppet being adjusted: each change eases in, then everything holds perfectly still before the next change, and earlier changes stay in place.
+
+<Picture 1> is the appearance reference: keep exactly this woman's face, wet-look jet-black slicked-back hair, cobalt-blue winged eyeshadow with small rhinestones, dark eyebrows, freckles, glossy deep-plum lips, chrome ear cuffs, iridescent silver high collar, pale peach studio backdrop and crisp beauty lighting.
+
+<Video 1> is the performance reference: follow its head pose, timing, eyes, eyebrows, jaw, lips, teeth and tongue exactly, frame by frame, including the still pauses. Do not copy its gray untextured surface, bald head or bare shoulders.
+
+Performance, in order (each change is added on top of the previous ones):
+0.0-0.2s: neutral face looking into the lens.
+0.3-0.9s: the jaw slowly drops all the way, mouth wide open.
+1.1-1.7s: the tongue slowly slides far out and down over the lower lip.
+1.8-2.3s: both eyes open very wide.
+2.5-2.9s: both eyebrows rise high.
+3.1-3.6s: the jaw and tongue shift sideways.
+3.8-4.2s: the eye on the right side of the frame slowly closes into a wink.
+4.3-4.9s: the head slowly tilts to one side; the final pose holds: mouth wide open, tongue out, one eye shut.
+
+Same woman and same framing from the first frame to the last. Only the named feature moves during each step; the rest of the face holds its pose. Natural skin texture, wet pink tongue, makeup stays intact.
